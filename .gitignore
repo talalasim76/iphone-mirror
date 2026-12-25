@@ -1,0 +1,12 @@
+.venv/
+vendor/
+build/
+dist/
+logs/
+developer-images/
+__pycache__/
+wifi.json
+window.ini
+paired.txt
+receiver.pem
+*.ipa
